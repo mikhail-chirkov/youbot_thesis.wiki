@@ -1,9 +1,11 @@
-Navigation
-To build a map [gmapping](http://wiki.ros.org/gmapping) is used. Then, to navigate on the prepared, map [move_base](http://wiki.ros.org/move_base) and [AMCL](http://wiki.ros.org/amcl) are used. Sometimes blue, red and yellow danger tapes may appear on the floor. Robot detects their positions by using OpenCV, then these points are added to the map to avoid them. The example of red line detection is represted in the following video.
+## Navigation
+
+To build a map [gmapping](http://wiki.ros.org/gmapping) and (explore_lite)[http://wiki.ros.org/explore_lite] packages are used. Then, to navigate on the prepared, map [move_base](http://wiki.ros.org/move_base) and [AMCL](http://wiki.ros.org/amcl) are used. Sometimes blue, red and yellow danger tapes may appear on the floor. Robot detects their positions by using OpenCV, then these points are added to the map to avoid them. The example of red line detection is represted in the following video.
 
 [![maxresdefault (6)](https://user-images.githubusercontent.com/68658068/117089678-72d0a080-ad56-11eb-8a38-d7307db1262d.jpg)](https://www.youtube.com/watch?v=Qk4FWbUZ-5A&ab_channel=AlexT)
 
 Exploration
+
 
 
 Precise motion (approach)
