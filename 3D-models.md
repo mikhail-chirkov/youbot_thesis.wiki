@@ -7,6 +7,6 @@ https://www.thingiverse.com/thing:4764063
 
 **Jetson Xavier housing**
 
-![20210315_203731 (2)](https://user-images.githubusercontent.com/68658068/117090219-05be0a80-ad58-11eb-83ba-5bfc40ef4930.jpg)
+[![maxresdefault (7)](https://user-images.githubusercontent.com/68658068/117090731-6b5ec680-ad59-11eb-8711-82976f878be8.jpg)](https://www.youtube.com/watch?v=4cl0Y3BSQSs&ab_channel=AlexT)
 
 https://www.thingiverse.com/thing:4814726
