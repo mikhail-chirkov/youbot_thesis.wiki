@@ -1,3 +1,4 @@
-moveit
+Manipulation pipeline is based on [MoveIt](https://moveit.ros.org/). On the first step, robot subscribes to the ROS topic with detected objects and calculates inverse kinematics to reach a pregrasp pose. Then, if the pose is reachable, robot performs a linear movement to the grasp pose. After that, gripper service from Arduino Mega is executed.
+The objects are stored on the back plate of the robot in one of 3 possible positions. When these positions are occupied, robot starts to deliver these objects. The demontration of the manipulation pipeline:
 
 [![maxresdefault (3) (1)](https://user-images.githubusercontent.com/68658068/117088783-c1c90680-ad53-11eb-8759-d352c6dce493.jpg)](https://www.youtube.com/watch?v=uHwFv4nPx6M&ab_channel=MikhailChirkov)
