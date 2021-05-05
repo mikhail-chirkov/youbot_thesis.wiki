@@ -16,7 +16,8 @@ On the first of the computer vision pipeline, objects from [RoboCup@Work ruleboo
 
 <img src="https://user-images.githubusercontent.com/68658068/117140747-08e3e580-adae-11eb-9f23-303e052115da.png" width="50%" height="50%">
 
-**Topic**
+## **Topic**
+
 Finally, the detected parameters of every object are published on a ROS topic with the following structure:
 *	string **name** – name of a detected object from the rulebook notation
 *	uint32 **state** – state of the object (standing vertically - 0 or lying horizontally - 1)
