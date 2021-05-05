@@ -14,8 +14,7 @@ On the first of the computer vision pipeline, objects from [RoboCup@Work ruleboo
 
 **PCL**
 
-![images](https://user-images.githubusercontent.com/68658068/117140747-08e3e580-adae-11eb-9f23-303e052115da.png)
-
+<img src="https://user-images.githubusercontent.com/68658068/117140747-08e3e580-adae-11eb-9f23-303e052115da.png" width="50%" height="50%">
 
 **Topic**
 
