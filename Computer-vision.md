@@ -18,7 +18,7 @@ After the objects are detected, OpenCV is used for processing. A combination of 
 ## **PCL**
 
 Point Cloud Library is used to detect the service area using RANSAC algorithm. Then, PCL in combination with TF libraries is used to find a pose
-of the object relative to the robot. The picture shows the segmented ground plane:
+of the object relative to the robot. The picture shows the segmented ground plane of the same frame from the previous section:
 
 <img src="https://user-images.githubusercontent.com/68658068/117140747-08e3e580-adae-11eb-9f23-303e052115da.png" width="50%" height="50%">
 
