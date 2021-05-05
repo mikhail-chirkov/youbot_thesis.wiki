@@ -5,19 +5,20 @@ Robot should be able to detect a set of different objects from [RoboCup@Work rul
 
 ## **Object detection**
 
-On the first of the computer vision pipeline, objects are detected by YOLOv4 with the following result:
+On the first step of the computer vision pipeline, objects are detected by YOLOv4 with the following result:
 
 ![aa2](https://user-images.githubusercontent.com/68658068/117140079-4300b780-adad-11eb-95e9-bdcd4c561ae2.png)
 
 ## **OpenCV**
 
-After the objects are detected, OpenCV is used for processing. A combination of filters, edge detection, pricipal component analysis is used to find each object within its bounding box. 
+After the objects are detected, OpenCV is used for processing. A combination of filtering, edge detection, pricipal component analysis is used to find each object within its bounding box. 
 
 ![image](https://user-images.githubusercontent.com/68658068/117140713-01244100-adae-11eb-8bf1-e58a8fd08b48.png)
 
 ## **PCL**
 
-Point Cloud Library is used to detect the service area using RANSAC algorithm.
+Point Cloud Library is used to detect the service area using RANSAC algorithm. Then, PCL in combination with TF libraries is used to find a pose
+of the object relative to the robot. The picture shows the segmented ground plane:
 
 <img src="https://user-images.githubusercontent.com/68658068/117140747-08e3e580-adae-11eb-9f23-303e052115da.png" width="50%" height="50%">
 
