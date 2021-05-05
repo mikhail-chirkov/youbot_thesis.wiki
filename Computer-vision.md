@@ -10,11 +10,12 @@ On the first of the computer vision pipeline, objects from [RoboCup@Work ruleboo
 
 **OpenCV**
 
-![image](https://user-images.githubusercontent.com/68658068/117140713-01244100-adae-11eb-8bf1-e58a8fd08b48.png){:height="50%" width="50%"}
+![image](https://user-images.githubusercontent.com/68658068/117140713-01244100-adae-11eb-8bf1-e58a8fd08b48.png)
 
 **PCL**
 
 ![images](https://user-images.githubusercontent.com/68658068/117140747-08e3e580-adae-11eb-9f23-303e052115da.png)
+
 
 **Topic**
 
