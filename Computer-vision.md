@@ -11,9 +11,13 @@ On the first of the computer vision pipeline, objects are detected by YOLOv4 wit
 
 ## **OpenCV**
 
+After the objects are detected, OpenCV is used for processing. A combination of filters, edge detection, pricipal component analysis is used to find each object within its bounding box. 
+
 ![image](https://user-images.githubusercontent.com/68658068/117140713-01244100-adae-11eb-8bf1-e58a8fd08b48.png)
 
 ## **PCL**
+
+Point Cloud Library is used to detect the service area using RANSAC algorithm.
 
 <img src="https://user-images.githubusercontent.com/68658068/117140747-08e3e580-adae-11eb-9f23-303e052115da.png" width="50%" height="50%">
 
