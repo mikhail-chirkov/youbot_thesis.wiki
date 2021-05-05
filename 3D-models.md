@@ -2,4 +2,10 @@
 
 Custom youbot gripper 
 
+![20210315_203731 (2)](https://user-images.githubusercontent.com/68658068/117090219-05be0a80-ad58-11eb-83ba-5bfc40ef4930.jpg)
+https://www.thingiverse.com/thing:4764063
+
 nvidia xavier holder
+
+![gripper_box (1)](https://user-images.githubusercontent.com/68658068/117090262-2e460480-ad58-11eb-9480-99ba04381d40.jpg)
+https://www.thingiverse.com/thing:4814726
