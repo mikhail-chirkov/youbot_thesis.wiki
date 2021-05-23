@@ -29,6 +29,6 @@ Finally, the detected parameters of every object are published on a ROS topic wi
 *	uint32 **state** – state of the object (standing vertically - 0 or lying horizontally - 1)
 *	float32 **x** – x coordinate of an object in the robot frame
 *	float32 **y** - y coordinate of an object in the robot frame
-*	float32 **h** - z coordinate of an object in the robot frame (height)
+*	float32 **h** - height of an object
 *	float32 **angle** - orientation of an object in the robot frame
 *	float32 **plane_h** – a height of a service area
