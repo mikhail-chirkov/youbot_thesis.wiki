@@ -13,7 +13,7 @@ On the first step of the computer vision pipeline, objects are detected by YOLOv
 
 ## **OpenCV**
 
-After the objects are detected, OpenCV is used for postprocessing. A combination of filtering, edge detection and pricipal component analysis is used to find key pixels of each object representing its center, orientation, width, size within its bounding box. 
+After the objects are detected, OpenCV is used for postprocessing. A combination of filtering, edge detection and pricipal component analysis is used to find key pixels of each object representing its center, orientation, width, size within its bounding box. In the following steps these 2D pixels are used to estimate 6D pose of the object.
 
 ![image](https://user-images.githubusercontent.com/68658068/117140713-01244100-adae-11eb-8bf1-e58a8fd08b48.png)
 
