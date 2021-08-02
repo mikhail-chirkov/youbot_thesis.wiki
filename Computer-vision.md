@@ -1,5 +1,5 @@
 ## **Overview**
-Robot should be able to detect a set of different objects from [RoboCup@Work rulebook](https://github.com/robocup-at-work/rulebook). The pipeline consists of 3 steps. 1 - object detection and postprocessing, 2 - point cloud processing, 3 - transformations using ROS TF2 libraries. Finally, there is a ROS message with a list of detected objects.
+Robot should be able to detect a set of different objects from [RoboCup@Work rulebook](https://github.com/robocup-at-work/rulebook). The pipeline consists of 3 steps. 1 - object detection and postprocessing, 2 - point cloud processing, 3 - transformations using ROS TF2 libraries. Finally, there is a ROS message with a list of detected objects. The pipeline functions are combined in 3 custom C++ libraries for more convenient use.
 
 <img src="https://user-images.githubusercontent.com/68658068/127799856-8f373e12-0bb6-4928-abbb-edb6dc1ab4fd.png" width="60%" height="60%">
 
