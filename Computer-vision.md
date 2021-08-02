@@ -1,17 +1,21 @@
 ## **Overview**
-Robot should be able to detect a set of different objects from [RoboCup@Work rulebook](https://github.com/robocup-at-work/rulebook).
+Robot should be able to detect a set of different objects from [RoboCup@Work rulebook](https://github.com/robocup-at-work/rulebook). The pipeline consists of 3 steps. 1 - object detection and postprocessing, 2 - point cloud processing, 3 - transformations using ROS TF2 libraries. Finally, there is a ROS message with a list of detected objects.
 
 <img src="https://user-images.githubusercontent.com/68658068/127799856-8f373e12-0bb6-4928-abbb-edb6dc1ab4fd.png" width="60%" height="60%">
 
-Sometimes it is not possible to distinguish between objects using their class only, then additional filters for height and size are used to unambiguously define the object. The example of that is represented in the video below, there are two gray objects which have the same features but different size.
 
-[![maxresdefault (4) (1)](https://user-images.githubusercontent.com/68658068/117088966-56cbff80-ad54-11eb-87f8-2639c00be7b4.jpg)](https://www.youtube.com/watch?v=T_WpEOI2F4U&ab_channel=MikhailChirkov)
 
 ## **Object detection**
+
+TKDNN
 
 On the first step of the computer vision pipeline, objects are detected by YOLOv4 with the following result:
 
 ![aa2](https://user-images.githubusercontent.com/68658068/117140079-4300b780-adad-11eb-95e9-bdcd4c561ae2.png)
+
+Sometimes it is not possible to distinguish between objects using their class only, then additional filters for height and size are used to unambiguously define the object. The example of that is represented in the video below, there are two gray objects which have the same features but different size.
+
+[![maxresdefault (4) (1)](https://user-images.githubusercontent.com/68658068/117088966-56cbff80-ad54-11eb-87f8-2639c00be7b4.jpg)](https://www.youtube.com/watch?v=T_WpEOI2F4U&ab_channel=MikhailChirkov)
 
 ## **OpenCV**
 
@@ -19,7 +23,7 @@ After the objects are detected, OpenCV is used for postprocessing. A combination
 
 ![image](https://user-images.githubusercontent.com/68658068/117140713-01244100-adae-11eb-8bf1-e58a8fd08b48.png)
 
-## **PCL**
+## **PCL and TF**
 
 Point Cloud Library is used to detect the service area using RANSAC algorithm. Then, PCL in combination with TF libraries is used to find a pose
 of the object relative to the robot. The picture shows the segmented ground plane of the same frame from the previous section:
