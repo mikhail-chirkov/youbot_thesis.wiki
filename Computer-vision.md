@@ -7,9 +7,7 @@ Robot should be able to detect a set of different objects from [RoboCup@Work rul
 
 ## **Object detection**
 
-TKDNN
-
-On the first step of the computer vision pipeline, objects are detected by YOLOv4 with the following result:
+YOLOv4 is used for object detection tasks with C++ wrapper [tkDNN](https://github.com/ceccocats/tkDNN) On the first step of the computer vision pipeline, objects are detected by YOLOv4 with the following result:
 
 ![aa2](https://user-images.githubusercontent.com/68658068/117140079-4300b780-adad-11eb-95e9-bdcd4c561ae2.png)
 
