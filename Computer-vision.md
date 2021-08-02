@@ -1,7 +1,8 @@
 ## **Overview**
 Robot should be able to detect a set of different objects from [RoboCup@Work rulebook](https://github.com/robocup-at-work/rulebook).
 
-![zxc](https://user-images.githubusercontent.com/68658068/127799856-8f373e12-0bb6-4928-abbb-edb6dc1ab4fd.png)
+<img src="https://user-images.githubusercontent.com/68658068/127799856-8f373e12-0bb6-4928-abbb-edb6dc1ab4fd.png" width="40%" height="40%">
+
 Sometimes it is not possible to distinguish between objects using their class only, then additional filters for height and size are used to unambiguously define the object. The example of that is represented in the video below, there are two gray objects which have the same features but different size.
 
 [![maxresdefault (4) (1)](https://user-images.githubusercontent.com/68658068/117088966-56cbff80-ad54-11eb-87f8-2639c00be7b4.jpg)](https://www.youtube.com/watch?v=T_WpEOI2F4U&ab_channel=MikhailChirkov)
