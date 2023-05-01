@@ -28,6 +28,7 @@ Point Cloud Library is used to segment the service area with RANSAC algorithm. T
 ## **OpenCV**
 
 OpenCV is used to visualize the detected grasp poses:
+
 ![image](https://user-images.githubusercontent.com/68658068/117140713-01244100-adae-11eb-8bf1-e58a8fd08b48.png)
 
 ## **Topic**
