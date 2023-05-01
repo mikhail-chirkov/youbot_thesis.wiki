@@ -11,11 +11,11 @@ Robot is able to detect the set of objects from [RoboCup@Work rulebook](https://
 
 ## **Object detection**
 
-YOLOv4 is used for object detection tasks with C++ wrapper [tkDNN](https://github.com/ceccocats/tkDNN). On the first step of the computer vision pipeline, objects are detected by YOLOv4 with the following result:
+YOLOv4 with C++ wrapper [tkDNN](https://github.com/ceccocats/tkDNN) is used for object detection tasks. First first step of the computer vision pipeline:
 
 ![aa2](https://user-images.githubusercontent.com/68658068/117140079-4300b780-adad-11eb-95e9-bdcd4c561ae2.png)
 
-Sometimes it is not possible to distinguish between objects using their class only, then additional filters for height and size are used to unambiguously define the object. The example of that is represented in the video below, there are two gray objects which have the same features but different size.
+Sometimes it is not possible to distinguish between the objects by their class only. For those cases the additional filters for height and size are applied to unambiguously classify the object. There are two gray objects which have the same features but different size.
 
 [![maxresdefault (4) (1)](https://user-images.githubusercontent.com/68658068/117088966-56cbff80-ad54-11eb-87f8-2639c00be7b4.jpg)](https://www.youtube.com/watch?v=T_WpEOI2F4U&ab_channel=MikhailChirkov)
 
