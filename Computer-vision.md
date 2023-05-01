@@ -34,10 +34,10 @@ OpenCV is used to visualize the detected grasp poses:
 ## **Topic**
 
 Finally, the detected properties of each object are published on a ROS topic with the following structure:
-*	string **name** – name of a detected object from the rulebook notation
+*	string **name** – name of the detected object from the rulebook notation
 *	uint32 **state** – state of the object (standing vertically - 0 or lying horizontally - 1)
-*	float32 **x** – x coordinate of an object in the robot frame
-*	float32 **y** - y coordinate of an object in the robot frame
-*	float32 **h** - height of an object
-*	float32 **angle** - orientation of an object in the robot frame
-*	float32 **plane_h** – a height of a service area
+*	float32 **x** – x coordinate of the object in the robot frame
+*	float32 **y** - y coordinate of teh object in the robot frame
+*	float32 **h** - height of the object
+*	float32 **angle** - orientation of the object in the robot frame
+*	float32 **plane_h** – height of the service area
