@@ -19,17 +19,16 @@ Sometimes it is not possible to distinguish between the objects by their class o
 
 [![maxresdefault (4) (1)](https://user-images.githubusercontent.com/68658068/117088966-56cbff80-ad54-11eb-87f8-2639c00be7b4.jpg)](https://www.youtube.com/watch?v=T_WpEOI2F4U&ab_channel=MikhailChirkov)
 
-## **OpenCV**
-
-When the objects are classified, OpenCV is used for postprocessing. A combination of filtering, edge detection and pricipal component analysis is used to find key pixels of each object representing its center, orientation, width, size within its bounding box. In the following steps these 2D pixels are used to estimate 6D pose of the object.
-
-![image](https://user-images.githubusercontent.com/68658068/117140713-01244100-adae-11eb-8bf1-e58a8fd08b48.png)
-
 ## **PCL and TF**
 
-Point Cloud Library is used to segment the service area with RANSAC algorithm. Then, PCL in combination with TF libraries is used to cluster the objects, match templates and calculate the pose of an object relative to the robot. The picture shows the segmented ground plane of the same frame from the previous section:
+Point Cloud Library is used to segment the service area with RANSAC algorithm. Then, PCL in combination with TF libraries are used for clustering, pose estimation, PCA and final pose calculation. The picture shows the segmented ground plane of the same frame from the previous section:
 
 <img src="https://user-images.githubusercontent.com/68658068/117140747-08e3e580-adae-11eb-9f23-303e052115da.png" width="50%" height="50%">
+
+## **OpenCV**
+
+OpenCV is used to visualize the detected grasp poses:
+![image](https://user-images.githubusercontent.com/68658068/117140713-01244100-adae-11eb-8bf1-e58a8fd08b48.png)
 
 ## **Topic**
 
