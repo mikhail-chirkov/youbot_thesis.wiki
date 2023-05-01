@@ -21,7 +21,7 @@ Sometimes it is not possible to distinguish between the objects by their class o
 
 ## **PCL and TF**
 
-Point Cloud Library is used to segment the service area with RANSAC algorithm. Then, PCL in combination with TF libraries are used for clustering, pose estimation, PCA and final pose calculation. The picture shows the segmented ground plane of the same frame from the previous section:
+Point Cloud Library is used to segment out the service area with RANSAC algorithm. Then, PCL in combination with TF libraries are used for clustering, pose estimation, PCA and final pose calculation. The picture shows the segmented ground plane of the same frame from the previous section:
 
 <img src="https://user-images.githubusercontent.com/68658068/117140747-08e3e580-adae-11eb-9f23-303e052115da.png" width="50%" height="50%">
 
