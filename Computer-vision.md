@@ -27,14 +27,13 @@ When the objects are classified, OpenCV is used for postprocessing. A combinatio
 
 ## **PCL and TF**
 
-Point Cloud Library is used to find a distance to the object and to the service area, segmented with RANSAC algorithm. Then, PCL in combination with TF libraries is used to find a pose
-of the object relative to the robot. The picture shows the segmented ground plane of the same frame from the previous section:
+Point Cloud Library is used to segment the service area with RANSAC algorithm. Then, PCL in combination with TF libraries is used to cluster the objects, match templates and calculate the pose of an object relative to the robot. The picture shows the segmented ground plane of the same frame from the previous section:
 
 <img src="https://user-images.githubusercontent.com/68658068/117140747-08e3e580-adae-11eb-9f23-303e052115da.png" width="50%" height="50%">
 
 ## **Topic**
 
-Finally, the detected parameters of every object are published on a ROS topic with the following structure:
+Finally, the detected properties of each object are published on a ROS topic with the following structure:
 *	string **name** – name of a detected object from the rulebook notation
 *	uint32 **state** – state of the object (standing vertically - 0 or lying horizontally - 1)
 *	float32 **x** – x coordinate of an object in the robot frame
