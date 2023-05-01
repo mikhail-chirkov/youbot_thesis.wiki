@@ -15,7 +15,7 @@ YOLOv4 with C++ wrapper [tkDNN](https://github.com/ceccocats/tkDNN) is used for 
 
 ![aa2](https://user-images.githubusercontent.com/68658068/117140079-4300b780-adad-11eb-95e9-bdcd4c561ae2.png)
 
-Sometimes it is not possible to distinguish between the objects by their class only. For those cases the additional filters for height and size are applied to unambiguously classify the object. There are two gray objects which have the same features but different size.
+Sometimes it is not possible to distinguish between the objects by their class only. For those cases the additional filters for height and size are applied to unambiguously classify the object. For example, two gray objects have the same visual features but different size.
 
 [![maxresdefault (4) (1)](https://user-images.githubusercontent.com/68658068/117088966-56cbff80-ad54-11eb-87f8-2639c00be7b4.jpg)](https://www.youtube.com/watch?v=T_WpEOI2F4U&ab_channel=MikhailChirkov)
 
