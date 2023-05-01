@@ -2,7 +2,7 @@
 Robot is able to detect the set of objects from [RoboCup@Work rulebook](https://github.com/robocup-at-work/rulebook). The pipeline consists of 3 steps. 
 1. Object detection and postprocessing
 2. Point cloud processing
-3. Transformations are calculated via ROS TF2 libraries
+3. Calculating the final transformations
 4. ROS message with the list of detected objects is created
 
 <img src="https://user-images.githubusercontent.com/68658068/127799856-8f373e12-0bb6-4928-abbb-edb6dc1ab4fd.png" width="60%" height="60%">
